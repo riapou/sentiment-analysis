@@ -1,0 +1,4 @@
+timestamp,vocab_size,seq_length,embed_dim,lstm_units,batch_size,epochs,dropout,learning_rate,final_train_acc,final_val_acc,best_val_loss,test_acc,test_loss,normal_acc,normal_loss,hard_acc,hard_loss,notes
+2026-07-20 00:42:54,100000,128,768,0,16,5,0.1,2e-05,0.9920154946835843,0.929003359462486,0.253149330539656,0.9215159252788604,,0.6724137931034483,,0.55,,"V7: Persian BERT (HooshvareLab/bert-fa-base-uncased), PyTorch, fine-tuned"
+2026-07-20 20:28:47,100000,128,768,0,16,6,0.3,,1.0,0.9506726457399103,0.16594849338947124,0.9650067294751009,,0.5603448275862069,,0.45,,train with new data just for hard test
+2026-07-20 23:52:08,100000,128,768,0,16,6,0.3,,0.9907473057288713,0.9282844515869827,0.23687226945806,0.9258768229480535,,0.6681034482758621,,0.6166666666666667,,after add new data to main trainnig dataset
